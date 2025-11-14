@@ -1,0 +1,197 @@
+@font-face {
+    font-family: "TM Vinograd Filled";
+    src: url("../fonts/TMVinograd-Filled.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.ShowImg {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    object-position: 0 0;
+    overflow: hidden;
+    margin: 15px;
+    box-shadow: 0px 0px 50px #B78080;
+}
+.mainImgs
+{
+    min-height: 78.5vh;
+}
+body {
+    font-family: "TM Vinograd Filled";
+    font-size: 30pt;
+}
+
+.content {
+    background-color: lightgray;
+}
+
+header {
+    background-color: darkgray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+
+}
+
+.headerIconText {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+p {
+    margin-left: 20px;
+    color: #F5ABAB;
+    -webkit-text-stroke: 1px black;
+}
+
+.hrTop {
+    size: 5px;
+    color: #F5ABAB;
+    margin: 0;
+	padding: 0;
+	height: 2px;
+	border: none;
+	border-top: 2px solid #B78080;
+
+	border-bottom: 2px solid #F5F5F5;
+	background: #F5ABAB;
+
+}
+
+.hrBot {
+    size: 5px;
+    color: #F5ABAB;
+    margin: 0;
+	padding: 0;
+	height: 2px;
+	border: none;
+	border-top: 2px solid #F5F5F5;
+	border-bottom: 2px solid #B78080;
+	background: #F5ABAB;
+
+}
+
+.mainImgs {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+
+.search {
+    position: relative;
+    align-items: center;
+    border: 1px solid black;
+    padding: 5px;
+    width: 350px;
+    height: 40px;
+    background-color: #757575;
+    border-radius: 5px;
+}
+
+.inputSearch {
+    border: none;
+    height: 30px;
+    vertical-align: middle;
+    background-color: #F5F5F5;
+    color: #F5ABAB;
+    font-size: 18px;
+    padding: 2px 2px;
+    width: 340px;
+    margin: 0 0 0 5px;
+    outline-color: #B78080;
+}
+
+.submitSearch {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    margin: 0;
+    background: url(../img/search.png) no-repeat 50% 50%;
+}
+
+input::-webkit-search-cancel-button {
+    margin-right: 35px;
+}
+
+.inputSearch::placeholder {
+    color: #B78080;
+    font-size: 16px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+footer {
+    background-color: darkgray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bigImage {
+    display: none;
+    background: #F5ABAB;
+    width: 710px;
+    height: 510px;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    margin-left: -355px;
+    margin-top: -255px;
+    padding: 5px;
+    box-shadow: 0px 0px 50px #B78080;
+    animation: 2s show ease;
+}
+
+@keyframes show {
+    from {
+        width: 0;
+        height: 0;
+    }
+
+    to {
+        width: 710px;
+        height: 510px;
+    }
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.noFlex {
+    display: none;
+}
+
+.bigImage>.big {
+    width: 98%;
+    height: 98%;
+    overflow: hidden;
+}
+
+.close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 99;
+    width: 50px;
+    height: 50px;
+    background: url(../img/закрыть.png) no-repeat 50% 50%;
+    border: none;
+}
