@@ -10,7 +10,7 @@
     padding: 0;
 }
 
-.ShowImg {
+.showNews {
     width: 500px;
     height: 300px;
     object-fit: cover;
@@ -38,7 +38,6 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 50px;
-
 }
 
 .headerIconText {
@@ -77,10 +76,9 @@ p {
 	border-top: 2px solid #F5F5F5;
 	border-bottom: 2px solid #B78080;
 	background: #F5ABAB;
-
 }
 
-.mainImgs {
+.mainNews {
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
@@ -141,7 +139,7 @@ footer {
     justify-content: space-around;
     align-items: center;
 }
-
+/*
 .bigImage {
     display: none;
     background: #F5ABAB;
@@ -155,7 +153,7 @@ footer {
     padding: 5px;
     box-shadow: 0px 0px 50px #B78080;
     animation: 2s show ease;
-}
+}*/
 
 @keyframes show {
     from {
@@ -178,12 +176,12 @@ footer {
 .noFlex {
     display: none;
 }
-
+/*
 .bigImage>.big {
     width: 98%;
     height: 98%;
     overflow: hidden;
-}
+}*/
 
 .close {
     position: absolute;
