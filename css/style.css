@@ -78,9 +78,11 @@ body {
     margin: 0 0 0 5px;
     outline-color: #B78080;
 }
+
 .header__inputSearch:focus {
     background-color: white;
 }
+
 .header__submitSearch {
     position: absolute;
     right: 7px;
@@ -207,7 +209,7 @@ input::-webkit-search-cancel-button {
 }
 
 .overlay {
-    background-color: aqua;
+    background-color: #757575;
     position: absolute;
     z-index: 1;
     width: 100%;
@@ -217,6 +219,14 @@ input::-webkit-search-cancel-button {
 }
 
 svg {
-    transform: rotate(360deg);
-    transition: transform 0.5s ease;
+    animation: rotate-image 2s ease-in-out forwards;
+}
+
+@keyframes rotate-image {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
