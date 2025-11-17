@@ -6,25 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="./css/style.css" rel="stylesheet" type="text/css">
     <title>Новостной портал</title>
+    <script type="module" src="./js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            news();
+        });
+    </script>
 </head>
-
 <body>
     <div class="content">
-        <header class = "header">
-            <h1 class = "header__title">News API!</h1>            
+        <header class="header">
+            <h1 class="header__title">News API!</h1>
             <form class="header__search">
                 <input type="search" name="search" class="header__inputSearch" placeholder="Search..." autofocus
                     autocomplete="disabled">
                 <input type="submit" value="" class="header__submitSearch">
             </form>
         </header>
-        <main class = "main">
+        <main class="main">
             <hr class="main__hrTop">
             <div class="main__news"> </div>
             <hr class="main__hrBot">
         </main>
     </div>
-    <script type="text/javascript" src="./js/script.js"></script>
 </body>
-
 </html>

@@ -8,3 +8,5 @@ export const textDate = (date) => {
     }
     return new Date(date).toLocaleString('ru', options);
 }
+
+

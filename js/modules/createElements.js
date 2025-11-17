@@ -1,5 +1,4 @@
 
-
 const createContainer = (classList) => {
     const div = document.createElement('div');
     div.classList.add(classList);
@@ -20,16 +19,24 @@ const createParagraph = (textContent, classList) => {
     return p;
 }
 
-const createImage = (src, alt, classList) =>{
+const createImage = (src, alt, classList) => {
     const img = document.createElement('img');
     img.src = src;
     img.alt = alt;
     img.classList.add(classList);
-    return img;    
+    return img;
 }
 
+const createLink = (href) => {
+    const a = document.createElement('a');
+    a.href = href;
+    return a;
+}
 
-export {createContainer,
-createTitle,
-createParagraph,
-createImage,}
+export {
+    createContainer,
+    createTitle,
+    createParagraph,
+    createImage,
+    createLink,
+}
