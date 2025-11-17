@@ -48,7 +48,7 @@ const renderCard = (item) => {
     imageContainer.append(img);
 
     img.addEventListener('error', e =>{
-        e.target.src = './img/nophoto.png';
+        e.target.src = './img/nophoto.jpg';
     })
 
     const footer = document.createElement('div');

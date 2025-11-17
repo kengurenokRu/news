@@ -174,7 +174,7 @@ input::-webkit-search-cancel-button {
     font-size: 12pt;
     font-weight: 400;
     color: #c7baba;
-    min-height: 35%;
+    min-height: 30%;
 }
 
 .main__footerNews {
@@ -201,7 +201,7 @@ input::-webkit-search-cancel-button {
 
 .main__imageContainer {
     width: 100%;
-    min-height: 30%;
-    max-height: 30%;
+    min-height: 40%;
+    max-height: 40%;
     overflow: hidden;
 }
