@@ -12,6 +12,13 @@ const createTitle = (textContent, classList) => {
     return h2;
 }
 
+const createSubTitle = (textContent, classList) => {
+    const h2 = document.createElement('h3');
+    h2.classList.add(classList);
+    h2.textContent = textContent;
+    return h2;
+}
+
 const createParagraph = (textContent, classList) => {
     const p = document.createElement('p');
     p.classList.add(classList);
@@ -30,6 +37,7 @@ const createImage = (src, alt, classList) => {
 const createLink = (href) => {
     const a = document.createElement('a');
     a.href = href;
+    a.target = '_blank';
     return a;
 }
 
@@ -38,5 +46,6 @@ export {
     createTitle,
     createParagraph,
     createImage,
+    createSubTitle,
     createLink,
 }

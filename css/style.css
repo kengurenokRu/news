@@ -143,15 +143,25 @@ input::-webkit-search-cancel-button {
 .noFlex {
     display: none;
 }
+.main__title {
+    font-size: 30pt;
+    font-weight: 700;
+    color: #f5f5f5;
+    -webkit-text-stroke: 1px black;
+}
 
 
-.main__news {
+.main__newsBlock{
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
     padding: 20px;
+}
+.main__news {
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .main__newsCard {
@@ -206,6 +216,13 @@ input::-webkit-search-cancel-button {
     min-height: 40%;
     max-height: 40%;
     overflow: hidden;
+}
+
+.main__titleBlock{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
 }
 
 .overlay {
